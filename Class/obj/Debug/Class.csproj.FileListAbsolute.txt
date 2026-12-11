@@ -1,0 +1,7 @@
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\bin\Debug\Class.exe.config
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\bin\Debug\Class.exe
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\bin\Debug\Class.pdb
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\obj\Debug\Class.csproj.AssemblyReference.cache
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\obj\Debug\Class.csproj.CoreCompileInputs.cache
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\obj\Debug\Class.exe
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\Class\obj\Debug\Class.pdb

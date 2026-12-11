@@ -1,0 +1,7 @@
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\bin\Debug\geometricshape.exe.config
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\bin\Debug\geometricshape.exe
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\bin\Debug\geometricshape.pdb
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\obj\Debug\geometricshape.csproj.AssemblyReference.cache
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\obj\Debug\geometricshape.csproj.CoreCompileInputs.cache
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\obj\Debug\geometricshape.exe
+D:\Users\1213-11\Documents\2-ИСП\Кондратюк Е. С\geometricshape\obj\Debug\geometricshape.pdb
